@@ -25,7 +25,7 @@ export const services = [
     slug: "spring-replacement",
     icon: Cog,
     title: "Spring Replacement",
-    short: "The part that does 90% of the lifting — replaced safely, same day.",
+    short: "The part that does 90% of the lifting — replaced safely, .",
     description:
       "Torsion and extension springs are under enormous tension and are the most common cause of injury in DIY repairs. We replace both springs as a pair, balance the door, and test it under load before we leave.",
     bullets: ["Always replaced in pairs", "High-cycle springs available", "Door balance test included"],

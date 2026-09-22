@@ -16,10 +16,10 @@ export default function CtaBanner() {
             One call gets a technician moving toward you, not a hold queue.
           </p>
           <a
-            href="tel:18005551234"
+            href="tel:+16476195445"
             className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-8 py-4 text-sm font-bold text-white shadow-panel-lg transition-transform duration-300 hover:-translate-y-1"
           >
-            <Phone size={17} /> Call (800) 555-1234 now
+            <Phone size={17} /> Call +16476195445 
           </a>
         </Reveal>
       </div>

@@ -12,15 +12,18 @@ export default function Footer() {
       <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 py-16 sm:grid-cols-2 lg:grid-cols-4 lg:px-10">
         {/* Brand column */}
         <div>
-          <span className="flex items-center gap-3">
-
-            <span className="font-display text-lg font-bold uppercase tracking-tight text-ink">
-              Call <span className="text-red">Garage</span> Door
-            </span>
-          </span>
+          <Link to="/" className="inline-flex items-center">
+            <div className="flex items-center justify-center rounded-lg bg-ink px-3 py-2 lg:px-4 lg:py-2.5">
+              <img
+                src="/logo.png"
+                alt="Optimum Garage Door"
+                className="h-10 w-auto lg:h-12"
+              />
+            </div>
+          </Link>
           <p className="mt-4 text-sm leading-relaxed text-ink-soft/70">
             Licensed, insured garage door repair and installation. One call gets you a real
-            technician, a real price, and a door that works — same day, most days.
+            technician, a real price, and a door that works — most days.
           </p>
           <div className="mt-5 flex gap-3">
             {[Link2, Camera, Play].map((Icon, i) => (
@@ -80,10 +83,10 @@ export default function Footer() {
           </h4>
           <ul className="mt-4 space-y-3 text-sm text-ink-soft/70">
             <li className="flex items-center gap-3">
-              <Phone size={16} className="text-red" /> (800) 555-1234
+              <Phone size={16} className="text-red" /> +16476195445
             </li>
             <li className="flex items-center gap-3">
-              <Mail size={16} className="text-red" /> hello@callagaragedoor.example
+              <Mail size={16} className="text-red" /> optimumgaragedoorca@gmail.com
             </li>
             <li className="flex items-start gap-3">
               <MapPin size={16} className="mt-0.5 shrink-0 text-red" />
@@ -102,8 +105,8 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="relative border-t border-ink/10 px-6 py-5 lg:px-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-wider text-ink-soft/50 sm:flex-row">
-          <p>© {new Date().getFullYear()} Call a Garage Door. All rights reserved.</p>
-          <p>Licensed &amp; insured · Demo site — content for illustration only</p>
+          <p>© {new Date().getFullYear()} Optimum Garage Door. All rights reserved.</p>
+          <p>Licensed &amp; insured</p>
         </div>
       </div>
     </footer>

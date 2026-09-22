@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://www.optimumgaragedoor.ca/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://www.optimumgaragedoor.ca/about</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.optimumgaragedoor.ca/installation</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.optimumgaragedoor.ca/portfolio</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.optimumgaragedoor.ca/service-areas</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.optimumgaragedoor.ca/blog</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.optimumgaragedoor.ca/contact</loc>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>

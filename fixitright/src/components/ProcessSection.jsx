@@ -1,22 +1,16 @@
 import Reveal from "./Reveal";
 
 const garageProcess = [
-  {
-    title: "Call or Book Online",
-    body: "Tell us what’s going on – broken spring, opener issue, or a full replacement. We’ll give you a straight‑up price and a same‑day window.",
-  },
-  {
-    title: "On‑Site Diagnosis",
-    body: "A licensed technician arrives in a fully‑stocked van. They inspect your door, confirm the problem, and walk you through the options.",
-  },
-  {
-    title: "Repair or Install",
-    body: "Most repairs are completed in under an hour with parts we carry on the truck. If you need a new door, we install it right then and there.",
-  },
-  {
-    title: "Test & Clean Up",
-    body: "We cycle the door multiple times, adjust the balance, lube everything, and leave your garage cleaner than we found it.",
-  },
+  "Door won’t open or door won’t close",
+  "Door reverses unexpectedly",
+  "Loud or unusual noises",
+  "Door stuck in one position",
+  "Broken or worn springs",
+  "Off-track door panels",
+  "Remote or wall control not responding",
+  "Slow, jerky, or uneven door movement",
+  "Loose, frayed, or damaged cables",
+  "Door operates intermittently",
 ];
 
 export default function ProcessSection() {
@@ -28,10 +22,10 @@ export default function ProcessSection() {
       <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
         <Reveal className="max-w-xl">
           <p className="font-mono text-xs font-semibold uppercase tracking-widest text-amber">
-            How it works
+            Common issues we fix
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold uppercase tracking-tight sm:text-4xl">
-            From call to closed door
+            Garage door trouble?
           </h2>
         </Reveal>
 
@@ -40,16 +34,16 @@ export default function ProcessSection() {
           {/* Connecting line – desktop only */}
           <div className="absolute left-0 right-0 top-6 hidden h-px bg-ink/10 lg:block" />
 
-          {garageProcess.map((step, i) => (
-            <Reveal key={step.title} delay={i * 0.1} className="relative">
+          {garageProcess.map((issue, i) => (
+            <Reveal key={i} delay={i * 0.1} className="relative">
               <span className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-red bg-white font-display text-base font-bold text-red shadow-sm sm:h-12 sm:w-12 sm:text-lg">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="mt-3 font-display text-sm font-bold uppercase tracking-tight sm:mt-5 sm:text-lg">
-                {step.title}
+                {issue}
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-ink-soft/70 sm:mt-2 sm:text-sm">
-                {step.body}
+                We’ll diagnose and fix this issue promptly.
               </p>
             </Reveal>
           ))}

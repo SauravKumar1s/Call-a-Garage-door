@@ -12,6 +12,10 @@ import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import { Phone } from "lucide-react";
+
+// Phone number – keep in sync with your Hero / contact info
+const PHONE = "+1 (647) 619-5445";
 
 export default function App() {
   return (
@@ -33,6 +37,17 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
+
+      {/* 📞 FIXED CALL BUTTON – always visible on every page */}
+      <a
+        href={`tel:${PHONE.replace(/-/g, "")}`}
+        className="fixed bottom-4 left-4 z-50 flex items-center gap-2 rounded-full bg-red-600 px-4 py-2.5 text-white shadow-lg shadow-red-200 hover:bg-red-700 transition-all sm:bottom-6 sm:left-6 sm:px-5 sm:py-3"
+      >
+        <span className="animate-ring">
+          <Phone size={18} className="sm:size-[22px]" />
+        </span>
+        <span className="text-sm font-bold tracking-wide sm:text-base">{PHONE}</span>
+      </a>
     </div>
   );
 }

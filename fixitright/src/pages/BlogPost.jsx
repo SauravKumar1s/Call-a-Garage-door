@@ -33,7 +33,7 @@ export default function BlogPost() {
               <p className="font-display text-base font-bold uppercase tracking-tight text-ink">Still not sure what's wrong?</p>
               <p className="mt-1 text-sm text-ink-soft/60">A technician can diagnose it over the phone in most cases.</p>
             </div>
-            <a href="tel:18005551234" className="flex shrink-0 items-center gap-2 rounded-full bg-red px-5 py-3 text-sm font-bold text-white transition-transform hover:-translate-y-0.5">
+            <a href="tel:+16476195445" className="flex shrink-0 items-center gap-2 rounded-full bg-red px-5 py-3 text-sm font-bold text-white transition-transform hover:-translate-y-0.5">
               <Phone size={15} /> Call now
             </a>
           </div>

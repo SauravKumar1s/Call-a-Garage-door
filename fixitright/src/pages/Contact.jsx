@@ -29,7 +29,7 @@ export default function Contact() {
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-red/10 text-red"><Phone size={19} /></span>
                 <div>
                   <p className="font-display text-sm font-bold uppercase tracking-widest text-ink">Call</p>
-                  <a href="tel:18005551234" className="mt-1 block text-lg font-bold text-ink hover:text-red">(800) 555-1234</a>
+                  <a href="tel:18005551234" className="mt-1 block text-lg font-bold text-ink hover:text-red">+16476195445</a>
                   <p className="mt-1 text-xs text-ink-soft/50">Answered 7am – 9pm, every day</p>
                 </div>
               </div>
@@ -73,7 +73,7 @@ export default function Contact() {
                     For anything urgent, please call us directly.
                   </p>
                   <a href="tel:18005551234" className="mt-6 flex items-center gap-2 rounded-full bg-red px-6 py-3 text-sm font-bold text-white">
-                    <Phone size={15} /> (800) 555-1234
+                    <Phone size={15} /> +16476195445
                   </a>
                 </div>
               ) : (
@@ -93,7 +93,7 @@ export default function Contact() {
                       <input
                         required
                         type="tel"
-                        placeholder="(800) 555-1234"
+                        placeholder="+16476195445"
                         className="mt-2 w-full rounded-xl border border-black/10 bg-paper px-4 py-3 text-sm text-ink outline-none transition-colors focus:border-red"
                       />
                     </label>

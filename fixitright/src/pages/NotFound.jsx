@@ -15,7 +15,7 @@ export default function NotFound() {
         <Link to="/" className="rounded-full bg-red px-7 py-3.5 text-sm font-bold text-white transition-transform hover:-translate-y-0.5">
           Back to home
         </Link>
-        <a href="tel:18005551234" className="flex items-center gap-2 rounded-full border-2 border-paper/25 px-7 py-3.5 text-sm font-bold text-paper transition-all hover:-translate-y-0.5 hover:bg-paper hover:text-ink">
+        <a href="tel:+16476195445" className="flex items-center gap-2 rounded-full border-2 border-paper/25 px-7 py-3.5 text-sm font-bold text-paper transition-all hover:-translate-y-0.5 hover:bg-paper hover:text-ink">
           <Phone size={16} /> Call us
         </a>
       </div>

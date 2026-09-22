@@ -30,9 +30,18 @@ export const testimonials = [
 ];
 
 export const serviceAreas = [
-  "Fairview", "Birchwood", "Elmvale", "Maple Ridge", "Northgate",
-  "Riverside", "Cedar Park", "Hillcrest", "Lakeshore", "Oakridge",
-  "Brookfield", "Stonecreek",
+  "Toronto",
+  "Mississauga",
+  "Brampton",
+  "Markham",
+  "Vaughan",
+  "Richmond Hill",
+  "Oakville",
+  "Burlington",
+  "Scarborough",
+  "Etobicoke",
+  "North York",
+  "Milton",
 ];
 
 export const brands = [
@@ -50,7 +59,7 @@ export const blogPosts = [
     body: [
       "Look straight up above the door before you touch anything. If you see a torsion spring split into two pieces with a visible gap, that's a spring failure — the door will feel extremely heavy or won't budge at all.",
       "If the springs look intact but one side of the door hangs lower than the other, or you can see a loose cable coiled near the bottom bracket, that's a cable failure instead. The door may still move but will hang crooked.",
-      "Either way, don't pull the emergency release or try to force the door manually. A loaded spring or a slipped cable under tension can cause serious injury. Both repairs take a trained technician under an hour, and both are jobs we handle same-day in most areas.",
+      "Either way, don't pull the emergency release or try to force the door manually. A loaded spring or a slipped cable under tension can cause serious injury. Both repairs take a trained technician under an hour, and both are jobs we handle in most areas.",
     ],
   },
   {
