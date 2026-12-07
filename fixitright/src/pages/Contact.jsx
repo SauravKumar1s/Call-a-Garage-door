@@ -3,6 +3,7 @@ import { Phone, Mail, MapPin, Clock3, CheckCircle2, Send } from "lucide-react";
 import PageHero from "../components/PageHero";
 import Reveal from "../components/Reveal";
 import { services } from "../data/services";
+import config from "../config";
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
@@ -37,7 +38,7 @@ export default function Contact() {
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-red/10 text-red"><Mail size={19} /></span>
                 <div>
                   <p className="font-display text-sm font-bold uppercase tracking-widest text-ink">Email</p>
-                  <p className="mt-1 text-lg font-bold text-ink">hello@callagaragedoor.example</p>
+                  <p className="mt-1 text-lg font-bold text-ink">{config.CONTACT_EMAIL}</p>
                   <p className="mt-1 text-xs text-ink-soft/50">Replies within one business day</p>
                 </div>
               </div>

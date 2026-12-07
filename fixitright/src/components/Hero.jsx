@@ -171,7 +171,7 @@ export default function Hero() {
       console.error("❌ Web3Forms error:", error);
 
       // FALLBACK: Open default email client
-      const mailtoLink = `mailto:optimumgaragedoorca@gmail.com?subject=New Garage Door Service Request&body=${encodeURIComponent(
+      const mailtoLink = `mailto:${config.CONTACT_EMAIL}?subject=New Garage Door Service Request&body=${encodeURIComponent(
         `Service: ${formState.service}\nName: ${formState.name}\nPhone: ${formState.phone}\nEmail: ${formState.email}\nCity: ${formState.city}\nMessage: ${formState.message}`
       )}`;
       console.log("📧 Falling back to mailto:", mailtoLink);

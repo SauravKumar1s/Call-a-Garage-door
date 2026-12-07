@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Link2, Camera, Play } from "lucide-react";
 import { services } from "../data/services";
 import { serviceAreas } from "../data/content";
+import config from "../config";
 
 export default function Footer() {
   return (
@@ -86,7 +87,7 @@ export default function Footer() {
               <Phone size={16} className="text-red" /> +16476195445
             </li>
             <li className="flex items-center gap-3">
-              <Mail size={16} className="text-red" /> optimumgaragedoorca@gmail.com
+              <Mail size={16} className="text-red" /> {config.CONTACT_EMAIL}
             </li>
             <li className="flex items-start gap-3">
               <MapPin size={16} className="mt-0.5 shrink-0 text-red" />
